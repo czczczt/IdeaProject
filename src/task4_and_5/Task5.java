@@ -115,8 +115,8 @@ public class Task5 {
 
         java.util.Arrays.sort(tasks);
         System.out.println("сортировка");
-        for (Task t : tasks) {
-            System.out.println(t);
+        for (int i = 0; i < tasks.length; i++) {
+            System.out.println(tasks[i]);
         }
     }
 }
