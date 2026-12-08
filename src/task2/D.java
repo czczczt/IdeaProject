@@ -4,10 +4,10 @@ import java.util.Scanner;
 
 public class D {
     public static double func(double x) {
-        double y = Math.round((x - (int) x) * 1000000.0) / 1000000.0; // double - int = double
+        double y = x - (int) x;
         System.out.println(x);
         System.out.println((int) x);
-        System.out.println(y);
+        System.out.printf("%.2f", y);
         return y;
     }
     public static void main(String[] args) {

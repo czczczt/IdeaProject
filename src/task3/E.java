@@ -3,8 +3,20 @@ package task3;
 import java.util.Scanner;
 
 public class E {
-    public static double withoutNds(double price, double percent) {
-        return (price / (100 + percent)) * 100;
+    public static double withoutNds(double[] data) {
+        return (data[0] / (100 + data[1])) * 100;
+    }
+
+    public static double[] inputNum() {
+        double[] data = new double[2];
+        System.out.print("Введите цену товара: ");
+        data[0] = read(2);
+        System.out.print("Введите НДС: ");
+        data[1] = read(2);
+        return data;
+    }
+    public static void printRes(double without) {
+        System.out.printf("Стоимость товара: %.2f%n", without);
     }
 
     public static double read(int type) {
@@ -24,7 +36,7 @@ public class E {
                 if (num > 0) {
                     f = true;
                 } else {
-                    System.out.println("Число не может быть отрицательным или равным нулю1");
+                    System.out.println("Число не может быть отрицательным или равным нулб");
                 }
             } catch (Exception e) {
                 scanner.nextLine();
@@ -41,14 +53,9 @@ public class E {
             int com = (int) read(1);
             switch (com) {
                 case 1 -> {
-                    System.out.print("Введите цену товара: ");
-                    double price = read(2);
-
-                    System.out.print("Введите НДС: ");
-                    double percent = read(2);
-
-                    double without = withoutNds(price, percent);
-                    System.out.printf("Стоимость товара: %.2f%n", without);
+                    double[] data = inputNum();
+                    double without = withoutNds(data);
+                    printRes(without);
                     System.out.println(text);
                 }
                 case 2 -> {
