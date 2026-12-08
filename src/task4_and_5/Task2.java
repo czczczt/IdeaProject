@@ -1,4 +1,4 @@
-package task4;
+package task4_and_5;
 
 public class Task2 {
 
@@ -31,8 +31,8 @@ public class Task2 {
             if (other == null || getClass() != other.getClass()) {
                 return false;
             }
-            Task t = (Task) other;
-            return java.util.Objects.equals(name, t.name);
+            Task otherTask = (Task) other;
+            return java.util.Objects.equals(name, otherTask.name);
         }
 
         @Override
@@ -120,9 +120,9 @@ public class Task2 {
 
 
 
-// Создайте иерархию Task → StudyTask, WorkTask, PersonalTask. +
+// Создайте иерархию Task → StudyTask, WorkTask, PersonalTask.
 //
-//В базовом классе разместите название, описание, приоритет, срок и статус. +
+//В базовом классе разместите название, описание, приоритет, срок и статус.
 //Добавьте в наследников собственные параметры.
 //Реализуйте общий метод getDescription().
 //Реализуйте toString(), equals() и hashCode() в базовом классе.

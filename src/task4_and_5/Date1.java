@@ -1,4 +1,4 @@
-package task4;
+package task4_and_5;
 
 public class Date1 {
     private int day;
@@ -15,7 +15,7 @@ public class Date1 {
     }
 
     public boolean isLeapYear(int year) {
-        return (year % 400 == 0) || (year % 4 == 0 && year % 100 != 0);
+        return (year % 400 == 0) || (year % 4 == 0 && year % 100 != 0); // || или && и
     }
 
     public void isLeapYear() { // перегрузка
